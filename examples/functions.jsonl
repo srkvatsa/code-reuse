@@ -1,0 +1,4 @@
+{"id":"increment","family":"increment","split":"train","code":"def f(x):\n    return x + 1","renamed":"def f(n):\n    return n + 1","generated":"def f(x):\n    return 1 + x","cases":[{"call":"f(2)","answer":"3"},{"call":"f(5)","answer":"6"}]}
+{"id":"double","family":"double","split":"train","code":"def f(x):\n    return x * 2","renamed":"def f(n):\n    return n * 2","generated":"def f(x):\n    return x + x","cases":[{"call":"f(3)","answer":"6"},{"call":"f(5)","answer":"10"}]}
+{"id":"absolute","family":"absolute","split":"train","code":"def f(x):\n    return abs(x)","renamed":"def f(n):\n    return abs(n)","generated":"def f(x):\n    return x if x >= 0 else -x","cases":[{"call":"f(-3)","answer":"3"},{"call":"f(7)","answer":"7"}]}
+{"id":"square","family":"square","split":"test","code":"def f(x):\n    return x * x","cases":[{"call":"f(3)","answer":"9"},{"call":"f(5)","answer":"25"}]}

@@ -1,0 +1,3 @@
+{"id":"text-add","split":"train","text":"Addition combines quantities. A function takes inputs and returns an output. The sum of two and three is five. A program can compute the same result using different expressions."}
+{"id":"text-loop","split":"train","text":"A loop repeats a calculation. A conditional chooses between alternatives. Lists store ordered values. Reading a function means following its operations on the given input."}
+{"id":"text-eval","split":"test","text":"A variable stores a value. Functions may return numbers or strings."}
